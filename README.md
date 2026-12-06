@@ -73,7 +73,7 @@ the libraries load from the jsDelivr CDN and the AI model downloads once
    applied by one shared transform before encoding, so the preview and
    every export agree frame by frame.
 
-Limits: ~15 s of animation, max 120 frames, frames wider than 1280 px
+Limits: ~15 s of animation, max 200 frames, frames wider than 1280 px
 are downscaled, max 5 files per batch.
 
 ## The model download (read this before you fork)
